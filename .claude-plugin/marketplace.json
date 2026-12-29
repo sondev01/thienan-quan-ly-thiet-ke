@@ -1,0 +1,16 @@
+{
+  "name": "thienan-quan-ly-thiet-ke",
+  "owner": {
+    "name": "Phòng Quản lý Thiết kế"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Quản lý Thiết kế: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-quan-ly-thiet-ke",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Quản lý Thiết kế: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
